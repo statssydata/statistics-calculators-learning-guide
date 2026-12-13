@@ -2,7 +2,111 @@
 
 This guide helps students, researchers, and analysts choose a calculator that matches their data and research question. A calculator can check arithmetic and show a result; it cannot decide whether the study design, assumptions, or interpretation are appropriate. Read the cautions before reporting any result.
 
-## Quick guide
+## Full catalog: 69 calculator and test-selection tools
+
+The categorized calculator directory contains 69 distinct linked tools. Use this index to find one that matches the research question, then read its own instructions and assumptions before interpreting results.
+
+### ANOVA and post-hoc tests
+
+- [Bonferroni Correction Calculator](https://statssy.com/calculator/bonferroni-correction-calculator/) — adjusts the significance threshold for multiple comparisons.
+- [Games–Howell Test Calculator](https://statssy.com/calculator/games-howell-test-calculator/) — performs post-hoc pairwise comparisons when variances or sample sizes differ.
+- [One-Way ANOVA Calculator](https://statssy.com/calculator/one-way-anova-calculator/) — tests mean differences across three or more independent groups.
+- [Tukey HSD Post-Hoc Calculator](https://statssy.com/calculator/tukey-hsd-post-hoc-calculator/) — identifies group pairs that differ after ANOVA.
+- [Two-Way ANOVA with Replication](https://statssy.com/calculator/two-way-anova-with-replication-calculator/) — evaluates two factors and their interaction with repeated observations per cell.
+- [Two-Way ANOVA without Replication](https://statssy.com/calculator/two-way-anova-without-replication-calculator/) — evaluates two factors when each cell has one observation.
+
+### Confidence intervals
+
+- [One-Sample t Confidence Interval](https://statssy.com/calculator/confidence-interval-one-sample-t-test/) — estimates a population mean from one sample when population SD is unknown.
+- [One-Sample z Confidence Interval](https://statssy.com/calculator/confidence-interval-one-sample-z-test/) — estimates a mean when population SD is known.
+- [Paired t Confidence Interval](https://statssy.com/calculator/confidence-interval-paired-t-test/) — estimates a mean paired difference.
+- [Two-Proportion z Confidence Interval](https://statssy.com/calculator/confidence-interval-two-proportion-z-test/) — estimates the difference between two proportions.
+- [Two-Sample t Confidence Interval, Equal Variance](https://statssy.com/calculator/confidence-interval-two-sample-t-test-equal-variance/) — estimates a difference between independent means under an equal-variance model.
+- [Two-Sample t Confidence Interval, Unequal Variance](https://statssy.com/calculator/confidence-interval-two-sample-t-test-unequal-variance/) — estimates a difference between independent means without assuming equal variances.
+- [Two-Sample z Confidence Interval](https://statssy.com/calculator/confidence-interval-two-sample-z-test/) — estimates a difference between means when both population SDs are known.
+- [One-Proportion z Interval](https://statssy.com/calculator/confidence-interval-one-proportion-z-test-calculator/) — estimates a single population proportion.
+
+### Descriptive statistics
+
+- [Boxplot and Five-Number Summary](https://statssy.com/calculator/boxplot-plotter-five-number-summary-calculator/) — reports quartiles, spread, and potential outliers in a boxplot.
+- [Coefficient of Variation](https://statssy.com/calculator/coefficient-of-variation-calculator/) — compares relative variability using SD relative to the mean.
+- [Empirical Rule](https://statssy.com/calculator/empirical-rule-calculator/) — estimates proportions within one, two, or three SDs for an approximately normal distribution.
+- [Interquartile Range (IQR)](https://statssy.com/calculator/interquartile-range-iqr-calculator/) — calculates Q1, Q3, IQR, and outlier boundaries.
+- [Measures of Central Tendency](https://statssy.com/calculator/measures-of-central-tendency-calculator/) — calculates mean, median, and mode.
+- [Standard Deviation](https://statssy.com/calculator/standard-deviation-calculator/) — calculates sample or population spread around the mean.
+
+### Diagnostics and model checking
+
+- [Breusch–Pagan Test](https://statssy.com/calculator/breusch-pagan-test-calculator/) — tests for non-constant regression error variance.
+- [Critical F Score](https://statssy.com/calculator/critical-f-score-calculator/) — finds an F critical value from alpha and degrees of freedom.
+- [Durbin–Watson](https://statssy.com/calculator/durbin-watson-calculator/) — checks first-order residual autocorrelation.
+- [Shapiro–Wilk Test](https://statssy.com/calculator/shapiro-wilk-test-calculator/) — assesses whether sample data are consistent with a normal distribution.
+- [Which Statistical Test to Use?](https://statssy.com/calculator/which-statistical-test-to-use/) — guides test selection from the data and research question.
+
+### Distributions
+
+- [Binomial Distribution](https://statssy.com/calculator/binomial-distribution-calculator/) — calculates probabilities for a fixed number of independent trials with a common success probability.
+- [Hypergeometric Distribution](https://statssy.com/calculator/hypergeometric-distribution-calculator/) — calculates successes in sampling without replacement from a finite population.
+- [Normal Distribution](https://statssy.com/calculator/normal-distribution-calculator/) — finds probabilities or values for a normal variable.
+- [P-Value](https://statssy.com/calculator/p-value-calculator-for-all-distributions/) — obtains p-values from z, t, chi-square, or F statistics.
+- [Poisson Distribution](https://statssy.com/calculator/poisson-distribution-calculator/) — calculates event-count probabilities over a fixed interval.
+- [Probability Distribution](https://statssy.com/calculator/probability-distribution-calculator/) — summarises a custom discrete distribution from outcomes and probabilities.
+
+### Non-parametric tests
+
+- [Chi-Square Goodness of Fit](https://statssy.com/calculator/chi-square-goodness-of-fit-calculator/) — compares observed counts with an expected distribution.
+- [Chi-Square Test of Independence](https://statssy.com/calculator/chi-square-test-of-independence-calculator/) — assesses association between two categorical variables.
+- [Critical Chi-Square](https://statssy.com/calculator/critical-chi-square-calculator/) — finds a critical value from alpha and degrees of freedom.
+- [Dunn’s Test](https://statssy.com/calculator/dunns-test-calculator/) — performs pairwise comparisons after a Kruskal–Wallis test.
+- [Friedman Test](https://statssy.com/calculator/friedman-test-calculator/) — compares three or more matched groups.
+- [Kruskal–Wallis Test](https://statssy.com/calculator/kruskal-wallis-test-calculator/) — compares three or more independent groups using ranks.
+- [Mann–Whitney U Test](https://statssy.com/calculator/mann-whitney-u-test-calculator/) — compares two independent groups using ranks.
+- [Wilcoxon Signed-Rank Test](https://statssy.com/calculator/wilcoxon-signed-rank-test-calculator/) — compares two related samples using paired differences.
+
+### Power and sample size
+
+- [Sample Size Calculator](https://statssy.com/calculator/sample-size-calculator/) — estimates a sample size from confidence and precision inputs.
+- [Sample Size Power Calculator](https://statssy.com/calculator/sample-size-power-calculator/) — estimates sample size for a target effect and power.
+- [Statistical Power Calculator](https://statssy.com/calculator/statistical-power-calculator/) — estimates power for a specified test and design.
+
+### Regression and correlation
+
+- [Cook’s Distance](https://statssy.com/calculator/cooks-distance-calculator/) — flags regression observations for influence checks.
+- [Correlation Coefficient](https://statssy.com/calculator/correlation-coefficient-calculator/) — calculates Pearson or Spearman association from paired values.
+- [Covariance](https://statssy.com/calculator/covariance-calculator/) — measures how two variables vary together.
+- [Logistic Regression](https://statssy.com/calculator/logistic-regression-calculator/) — models a binary outcome using predictors.
+- [Multiple Linear Regression](https://statssy.com/calculator/multiple-linear-regression-calculator/) — models one continuous outcome with multiple predictors.
+- [Odds Ratio](https://statssy.com/calculator/odds-ratio-calculator/) — compares outcome odds between two groups.
+- [Regression Assumption Checker](https://statssy.com/calculator/regression-assumption-checker-by-statssy/) — checks key assumptions for a regression model.
+- [Risk Ratio](https://statssy.com/calculator/risk-ratio-calculator/) — compares outcome probabilities between two groups.
+- [ROC/AUC](https://statssy.com/calculator/roc-auc-calculator/) — assesses discrimination for a binary classifier.
+- [Simple Linear Regression](https://statssy.com/calculator/simple-linear-regression-calculator/) — estimates a line, slope, intercept, and R-squared for two variables.
+- [Spearman Rank Correlation](https://statssy.com/calculator/spearman-rank-correlation-calculator/) — measures monotonic association using ranks.
+- [Variance Inflation Factor (VIF)](https://statssy.com/calculator/vif-calculator/) — checks predictor multicollinearity.
+
+### Reliability and effect size
+
+- [Cohen’s d](https://statssy.com/calculator/cohens-d-calculator/) — standardises a difference between two group means.
+- [Cohen’s Kappa](https://statssy.com/calculator/cohens-kappa-calculator/) — measures categorical agreement between two raters beyond chance agreement.
+- [Cronbach’s Alpha](https://statssy.com/calculator/cronbachs-alpha-calculator/) — estimates internal consistency across scale items.
+- [Effect Size](https://statssy.com/calculator/effect-size-calculator/) — quantifies practical magnitude of a group difference.
+
+### z and t tests
+
+- [Critical t Score](https://statssy.com/calculator/critical-t-score-calculator/) — finds a critical t value for alpha and degrees of freedom.
+- [Critical z Score](https://statssy.com/calculator/critical-z-score-calculator/) — finds a critical z value for a selected tail.
+- [Fisher’s Exact Test](https://statssy.com/calculator/fishers-exact-test-calculator/) — tests association in a 2×2 table, including small samples.
+- [Margin of Error](https://statssy.com/calculator/margin-of-error-calculator/) — calculates survey or estimate precision from key inputs.
+- [One-Proportion z Test](https://statssy.com/calculator/one-proportion-z-test-calculator/) — tests a sample proportion against a hypothesised value.
+- [One-Sample t Test](https://statssy.com/calculator/one-sample-t-test-calculator/) — tests a sample mean against a hypothesised value when population SD is unknown.
+- [One-Sample z Test](https://statssy.com/calculator/one-sample-z-test/) — tests a sample mean when population SD is known.
+- [Two-Proportion z Test](https://statssy.com/calculator/two-proportion-z-test-calculator/) — compares two independent proportions.
+- [Two-Sample t Test, Equal Variance](https://statssy.com/calculator/two-sample-t-test-equal-variance/) — compares two independent means under an equal-variance model.
+- [Two-Sample z Test](https://statssy.com/calculator/two-sample-z-test-calculator/) — compares two means when population SDs are known.
+- [z Score](https://statssy.com/calculator/z-score-calculator/) — expresses a value in standard-deviation units from the mean.
+
+The directory contains related tools that answer different questions; for example, a confidence interval is not the same procedure as a hypothesis test, and an odds ratio is not the same as a risk ratio.
+## Selected interpretation guides: quick guide
 
 | Question or task | Calculator | Main check |
 | --- | --- | --- |
@@ -108,4 +212,4 @@ Use it when observations have a meaningful sequence, often in time-series regres
 
 ## Statssy calculator directory
 
-Browse Statssy's [statistics calculator directory](https://statssy.com/calculator/) to find these and other learning tools. Each linked calculator has its own inputs and notes; read its instructions before using it for coursework or research.
+Browse Statssy's [statistics calculator directory](https://statssy.com/statistics-calculator/) to find these and other learning tools. Each linked calculator has its own inputs and notes; read its instructions before using it for coursework or research.
